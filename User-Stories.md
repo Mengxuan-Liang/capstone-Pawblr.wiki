@@ -38,6 +38,8 @@
 > * When I'm on the `/dumposts` page:
 > > * I can view all DumPosts and their associated labels, DumComments and DumLikes.
 > > > * So that I can read and interact with the thoughts and memes of other users, and add my own thoughts and memes in the DumComments.
+> * When I'm on the `/blog` page:
+> > * I can view my own DumPosts and their associated labels, DumComments and DumLikes.
 ## Updating DumPosts
 * As a logged in user, I want to be able to edit my DumPosts by clicking an Edit button associated with the DumPost.
 > * When I'm on the `/blog` page:
