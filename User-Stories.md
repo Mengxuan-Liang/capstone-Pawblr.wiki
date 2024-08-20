@@ -109,7 +109,7 @@
 ## 5. Labels
 ## Viewing Labels
 * As a logged in user, I want to be able to view labels on DumPosts.
-> * When I'm on the `/dumposts` page:
+> * When I'm on the `/dumposts` or `/blog` pages:
 > > * I should be able to see a list of labels associated with DumPosts.
 > > * So that I can understand the context or themes of the DumPost.
 ## Adding Labels
