@@ -27,7 +27,7 @@
 > * While on any page of the site:
 > > * I can log out of my account and be redirected to a page displaying recent DumPosts.
 > > > * So that I can easily log out to keep my information secure.
-## 1. Posts
+# 1. Posts
 ## Create DumPosts
 * As a logged in user, I want to be able to post new DumPosts.
 > * When I'm on the `/new` page:
@@ -50,7 +50,7 @@
 > * When I'm on the `/blog` page:
 > > * I can click "Delete" to permanently delete a DumPost I have posted.
 > > > * So that when I realize I shouldn't have publicly said something, I can easily remove it.
-## 2. Comments
+# 2. Comments
 ## Create Comments
 * As a logged in user, I want to be able to post new comments.
 > * When I'm on the `/dumposts` page:
@@ -73,7 +73,7 @@
 > * When I'm on the `/dumposts` page:
 > > * I can click "Delete" to delete a comment I have posted.
 > > > * So that when I realize I shouldn't have publicly said something, I can easily remove it.
-## 3. Likes
+# 3. Likes
 ## Viewing Likes
 * As a logged in user, I want to be able to view the likes on a DumPost.
 > * When I'm on the `/dumposts` page:
@@ -90,7 +90,7 @@
 > * When I'm on the `/dumposts` or `/likes` pages:
 > > * I can click "Unlike" to permanently delete a Like I have added.
 > > > * So that I can change my mind about my appreciation for the content.
-## 4. Follows
+# 4. Follows
 ## Viewing Follows
 * As a logged-in user, I want to be able to view the list of users I follow.
 > * When I'm on the `/follow` page:
@@ -106,7 +106,7 @@
 > * When I'm on the `/users/:id` or `/follow` pages:
 > > * I can click "Unfollow" button to stop following that user.
 > > > * So that I can manage who I receive updates from.
-## 5. Labels
+# 5. Labels
 ## Viewing Labels
 * As a logged in user, I want to be able to view labels on DumPosts.
 > * When I'm on the `/dumposts` or `/blog` pages:
@@ -127,7 +127,7 @@
 > * When I'm on the `/blog` page:
 > > * I can click "Delete Label" button to remove a label from the post.
 > > > * So that I can remove outdated or incorrect labels from my photos.
-## 6. Search
+# 6. Search
 ## Searching for DumPosts
 * As a logged-in user, I want to be able to search for specific DumPost.
 > * When I'm on the `/search` page:
