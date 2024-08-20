@@ -1,5 +1,6 @@
 # Dumblr Home Page:
 <img width="679" alt="Screenshot 2024-08-20 at 4 50 16 PM" src="https://github.com/user-attachments/assets/43e57353-8bab-45c1-b141-4eb3ea821aa4">
+
 # Comment Page:
 <img width="461" alt="Screenshot 2024-08-20 at 4 33 29 PM" src="https://github.com/user-attachments/assets/6176262b-5039-45ce-84de-1962f6586fb8">
 
