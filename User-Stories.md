@@ -87,7 +87,7 @@
 > > > * So that I can express my appreciation for the content.
 ## Unliking a DumPost
 * As a logged-in user, I want to be able to unlike a DumPost that I previously liked.
-> * When I'm on the `/dumposts` page:
+> * When I'm on the `/dumposts` or `/likes` pages:
 > > * I can click "Unlike" to permanently delete a Like I have added.
 > > > * So that I can change my mind about my appreciation for the content.
 ## 4. Follows
@@ -103,7 +103,7 @@
 > > > * So that I can stay updated with their posts and activities.
 ## Unfollowing a User
 * As a logged-in user, I want to be able to unfollow a user I am currently following.
-> * When I'm on the `/users/:id` pages:
+> * When I'm on the `/users/:id` or `/follow` pages:
 > > * I can click "Unfollow" button to stop following that user.
 > > > * So that I can manage who I receive updates from.
 ## 5. Labels
