@@ -114,7 +114,7 @@
 > > * So that I can understand the context or themes of the DumPost.
 ## Adding Labels
 * As a logged in or logged out user, I want to be able to add labels to my posts.
-> * When I'm on the `/new` page:
+> * When I'm on the `/blog` page:
 > > * I can click the "Add Label" button and input a new label.
 > > > * So that I can categorize or tag my photos for better organization and searchability.
 ## Updating Labels
