@@ -2,7 +2,7 @@
 # 1. Posts
 > * Logged-in users can create, view, edit, and delete their posts.
 # 2. Comments
-> * Logged-in users can create, view, edit, and delete comments.
+> * Logged-in users can create, view, and delete comments.
 # 3. Likes
 > * Logged-in users can like, unlike posts and view the posts they like.
 # 4. Following Users
